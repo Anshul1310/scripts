@@ -1,6 +1,7 @@
 #!/bin/bash
 
 apna_log_path="/apne_logs/tax.log"
+sudo mkdir -p /apne_logs
 sudo touch "$apna_log_path"
 sudo setfacl -m g:guards:r "$apna_log_path"
 sudo setfacl -m g:wardens:r "$apna_log_path"
